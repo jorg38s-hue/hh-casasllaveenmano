@@ -1,0 +1,14 @@
+# Cabeceras para hosting estático compatible (Netlify, Cloudflare Pages).
+# En Apache se usa .htaccess. Si el hosting no lee ninguno, configúralas en su panel.
+# Si cambias el script en línea del <head>, actualiza su hash sha256 en script-src.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-ZrZD27F4hf/XDZSOh9yBdvpc0lW3oJOH8OUjqpK4s3c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  X-Frame-Options: SAMEORIGIN
+
+/assets/*
+  Cache-Control: public, max-age=2592000
+

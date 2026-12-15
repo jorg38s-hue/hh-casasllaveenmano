@@ -1,0 +1,13 @@
+{
+  "name": "H&H | Casas Llave en Mano",
+  "short_name": "H&H",
+  "lang": "es-CL",
+  "start_url": "/",
+  "icons": [
+    { "src": "assets/logo/favicon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/logo/favicon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#3A3D3F",
+  "background_color": "#F9F8F6",
+  "display": "browser"
+}
